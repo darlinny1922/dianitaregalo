@@ -1,0 +1,79 @@
+body {
+    background-color: #1a1a2e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    color: white;
+    overflow-x: hidden;
+}
+
+.escenario {
+    text-align: center;
+    position: relative;
+}
+
+.instruccion {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: #f1c40f;
+    text-shadow: 0 0 10px rgba(241, 196, 15, 0.5);
+}
+
+.tree-container {
+    position: relative;
+    display: inline-block;
+}
+
+.arbol {
+    font-size: 300px;
+    line-height: 1;
+}
+
+.regalo {
+    font-size: 100px;
+    cursor: pointer;
+    position: absolute;
+    bottom: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    transition: transform 0.3s;
+    z-index: 10;
+}
+
+.regalo:hover {
+    transform: translateX(-50%) scale(1.2);
+}
+
+.hidden {
+    display: none;
+}
+
+/* MENSAJE CUANDO SE ABRE */
+.mensaje-navideno {
+    font-size: 4rem;
+    color: #fff;
+    text-shadow: 0 0 15px #674188;
+    margin-top: 20px;
+    animation: aparecer 1s ease;
+}
+
+.foto-jk {
+    width: 450px;
+    border-radius: 30px;
+    border: 8px solid #674188;
+    box-shadow: 0 0 50px rgba(182, 146, 194, 0.5);
+    margin: 20px 0;
+}
+
+.subtitulo {
+    font-size: 2rem;
+    color: #B692C2;
+}
+
+@keyframes aparecer {
+    from { opacity: 0; transform: scale(0.5); }
+    to { opacity: 1; transform: scale(1); }
+}
